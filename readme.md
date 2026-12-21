@@ -3,8 +3,10 @@ Welcome to GoPython!
 GoPython is a lightweight Python wrapper for running Golang files inside of Python code, leading to way faster code. GoPython is similar to Cython, a Python wrapper for writing modules in C (like numpy).
 
 While GoPython and Go itself can be slightly slower, Go offers a huge performance boost of up to 200x faster for certain applications.
-![Speedtest Image][images/speedtest.jpg]
-Image from hxxps://levelup[.]gitconnected[.]com/why-programming-language-benchmarks-lie-4d81ff91b5a1
+
+![Speedtest Image](images/speedtest.jpg)
+
+*Image from [Level Up Coding](https://gitconnected.com)*
 # How do I use it?
 - GoPython will be reffered to as gp in this section
 - gp.build('file') - Builds file into cache for faster running later on, automatically deletes
