@@ -31,7 +31,7 @@ def run(file,args: list):
         raise FileNotFoundError('[GoPython] The file passed was not found. File passed: ' + str(file))
     if built[0]:
         print('r')
-        result = subprocess.run([(Path('.gopycache/') / Path(built[1]).stem),*(args or [])])
+        result = subprocess.run([(Path('.gopycache/') / Path(built[1]).stem).resolve(),*(args or [])])
         stderr = result.stderr
         if stderr:
             raise GoError(f'Got stderr from go build with length more than zero ({len(stderr)}).\nError: {stderr}')
