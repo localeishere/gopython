@@ -1,9 +1,11 @@
-from setuptools import find_packages, setup
+import os
+
+from setuptools import setup
 
 setup(
     name="gopythonrunner",
-    version="0.1.0",
-    packages=find_packages(),
+    version=os.environ.get("PACKAGE_VERSION", "0.1.0"),
+    py_modules=["gopython"],
     classifiers=[
         "Programming Language :: Python :: 3",
         "License :: OSI Approved :: MIT License",
