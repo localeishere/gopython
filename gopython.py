@@ -27,7 +27,7 @@ def build(file):
     built[1] = file
 
 def run(file,args: list):
-    if not Path(file).is_file() or not (Path('gopycache/') / Path(file).name):
+    if not Path(file).is_file() or not (Path('.gopycache/') / Path(file).name):
         raise FileNotFoundError('[GoPython] The file passed was not found. File passed: ' + str(file))
     if built[0]:
         print('r')
