@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gopythonrunner"
+description = "A lightweight Python wrapper for building and running Go programs from Python."
+readme = "readme.md"
+requires-python = ">=3.8"
+authors = [
+  { name = "localeishere", email = "371718915+localeishere@users.noreply.github.com" }
+]
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/localeishere/gopython"
