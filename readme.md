@@ -8,8 +8,13 @@ While GoPython and Go itself can be slightly slower than Cython, Go offers a hug
 
 *Image from [Level Up Coding](https://gitconnected.com)*
 # How do I use it?
+- To install GoPython, install it with the pip command:
+```bash
+pip install gopythonrunner
+```
 - GoPython will be reffered to as gp in this section
 ```py
+import gopython as gp
 gp.build('file') # Builds file into cache for faster running later on, automatically deletes
 
 gp.keep_cache = True #Keeps cache folder and its contents (Set to False by default, so it will automatically delete after running)
